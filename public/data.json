@@ -1266,6 +1266,18 @@
       "author": "Proakis and Manolakis",
       "id": "csvfv",
       "title": "Digital Signal Processing 4th edition"
+    },
+    {
+      "url": "https://github.com/sohansoharab/EEE-Text-Books/blob/master/power_system_analysis_Grainger-stevenson.pdf",
+      "title": "power_system_analysis_Grainger-stevenson",
+      "id": "vhj",
+      "author": "Grainger-stevenson"
+    },
+    {
+      "url": "https://devanush.github.io/naidu.git.io/PSA/Modern%20Power%20System%20Analysis%20by%20Nagrath%20Kothari.pdf",
+      "title": "Modern Power System Analysis by Nagrath Kothari",
+      "id": "gh54",
+      "author": "Nagrath Kothari"
     }
   ]
 }
