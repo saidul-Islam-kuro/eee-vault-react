@@ -326,6 +326,20 @@
           "name": "CSE-1111-CT(24-25)",
           "url": "https://raw.githubusercontent.com/KURO-RGBN/NOTES-STORAGE-01/main/CSE%20CT.pdf"
         }
+      ],
+      "videos": [
+        {
+          "type": "",
+          "classes": [
+            {
+              "type": "Lecture",
+              "videoId": "https://youtu.be/irqbmMNs2Bo",
+              "title": "C language full"
+            }
+          ],
+          "playlistId": "",
+          "title": "Class For Full course"
+        }
       ]
     },
     {
