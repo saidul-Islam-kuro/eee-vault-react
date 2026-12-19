@@ -1260,6 +1260,12 @@
       "id": "lib-20",
       "title": "Introductory Statistics",
       "author": "unknown"
+    },
+    {
+      "url": "https://github.com/sohansoharab/EEE-Text-Books/blob/master/Digital%20Signal%20Processing%204th%20edition%20-%20Proakis%20and%20Manolakis-compressed.pdf",
+      "author": "Proakis and Manolakis",
+      "id": "csvfv",
+      "title": "Digital Signal Processing 4th edition"
     }
   ]
 }
